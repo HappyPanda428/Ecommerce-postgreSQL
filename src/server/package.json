@@ -17,7 +17,7 @@
   "license": "ISC",
   "description": "",
   "dependencies": {
-    "@apollo/server": "^5.5.0",
+    "@apollo/server": "^6.0.1",
     "@as-integrations/express4": "^1.1.2",
     "@graphql-tools/schema": "^10.0.23",
     "@ngneat/falso": "^7.3.0",
